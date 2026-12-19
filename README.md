@@ -1,5 +1,4 @@
 # CodeAlpha Image Gallery
-
 ## Project Overview
 This Image Gallery is a responsive web application developed as part of my CodeAlpha Frontend Development Internship.
 
@@ -20,6 +19,17 @@ The project allows users to explore images, filter them by category, and view se
 - Close preview by clicking outside the image.
 - Close preview using the Escape key.
 - Smooth hover effects.
+
+## Project Screenshots
+
+### Full Image Gallery
+![Gallery](screenshots/Screenshot%202026-12-19%20195553.png)
+
+### Mountains Category
+![Mountains](screenshots/Screenshot%202026-12-19%20195635.png)
+
+### Image Preview
+![Preview](screenshots/Screenshot%202026-12-19%20195751.png)
 
 ## Project Structure
 ```text
